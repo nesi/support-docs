@@ -7,8 +7,17 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 23 Nov 2026 09:20:46 +1300</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 14:20:37 +1300</lastBuildDate>
     <atom:link href="http://docs.nesi.org.nz/software_updates.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Deprecating version 6.14.2 of ABAQUS.</title>
+      <category domain="type">deprecation</category>
+      <category domain="software">ABAQUS</category>
+      <pubDate>Mon, 30 Nov 2026 14:20:37 +1300</pubDate>
+      <description>ABAQUS/6.14.2 is deprecated and will be removed. Please change your scripts to use ABAQUS/2024 for longer term support.</description>
+      <guid>A877</guid>
+      <link>https://docs.nesi.org.nz/Software/Available_Applications/ABAQUS/</link>
+    </item>
     <item>
       <title>PCAngsd has been added.</title>
       <category domain="type">softwareAdded</category>

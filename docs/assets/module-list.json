@@ -21,6 +21,9 @@
         ],
         "admin_list": [
             {
+                "6.14.2": "ABAQUS/6.14.2 is deprecated and will be removed. Please change your scripts to use ABAQUS/2024 for longer term support."
+            },
+            {
                 "2019": "Warning: ABAQUS/2019 is old and marked for deletion. Please select a more recent version (try 'module spider ABAQUS') or let us know that you still need it."
             }
         ],
