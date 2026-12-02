@@ -23119,6 +23119,26 @@
         "force_hide": false,
         "force_show": false
     },
+    "UPCXX": {
+        "description": "UPC++ is a parallel programming library for developing C++ applications with the Partitioned Global Address Space (PGAS) model.",
+        "domains": [],
+        "extensions": [],
+        "licence_type": "",
+        "homepage": "https://github.com/BerkeleyLab/upcxx",
+        "support": "",
+        "versions": [
+            "2025.10.0-foss-2026"
+        ],
+        "admin_list": [],
+        "network_licences": [],
+        "default": "2025.10.0-foss-2026",
+        "default_type": "latest",
+        "last_updated": 1796176470,
+        "modulefile_text": "",
+        "module_path": "/opt/nesi/zen3/modules/all/UPCXX/2025.10.0-foss-2026.lua",
+        "force_hide": false,
+        "force_show": false
+    },
     "USEARCH": {
         "description": "USEARCH is a unique sequence analysis tool which offers search and clustering algorithms that are\n often orders of magnitude faster than BLAST.",
         "domains": [

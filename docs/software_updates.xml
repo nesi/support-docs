@@ -7,8 +7,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 14:20:37 +1300</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 15:20:47 +1300</lastBuildDate>
     <atom:link href="http://docs.nesi.org.nz/software_updates.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>UPCXX has been added.</title>
+      <category domain="type">softwareAdded</category>
+      <category domain="software">UPCXX</category>
+      <pubDate>Wed, 02 Dec 2026 15:20:47 +1300</pubDate>
+      <description>UPC++ is a parallel programming library for developing C++ applications with the Partitioned Global Address Space (PGAS) model.
+https://github.com/BerkeleyLab/upcxx
+This new module can be loaded with &lt;pre&gt;&lt;code&gt;module load UPCXX/2025.10.0-foss-2026&lt;/code&gt;&lt;/pre&gt;</description>
+      <guid>A868</guid>
+      <link>https://docs.nesi.org.nz/Software/Available_Applications/?search=UPCXX</link>
+    </item>
     <item>
       <title>Deprecating version 6.14.2 of ABAQUS.</title>
       <category domain="type">deprecation</category>
