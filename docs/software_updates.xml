@@ -7,8 +7,38 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 15:20:47 +1300</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 11:20:40 +1300</lastBuildDate>
     <atom:link href="http://docs.nesi.org.nz/software_updates.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>MetaHipMer2 has been added.</title>
+      <category domain="type">softwareAdded</category>
+      <category domain="software">MetaHipMer2</category>
+      <pubDate>Thu, 03 Dec 2026 11:20:40 +1300</pubDate>
+      <description>Assessing the quality of metagenome-derived genome bins using machine learning
+https://bitbucket.org/berkeleylab/mhm2/src/master/
+This new module can be loaded with &lt;pre&gt;&lt;code&gt;module load MetaHipMer2/2.2.2.0-foss-2026&lt;/code&gt;&lt;/pre&gt;</description>
+      <guid>A871</guid>
+      <link>https://docs.nesi.org.nz/Software/Available_Applications/?search=MetaHipMer2</link>
+    </item>
+    <item>
+      <title>Rosetta/3.15-foss-2026 added.</title>
+      <category domain="type">versionAdded</category>
+      <category domain="software">Rosetta</category>
+      <pubDate>Thu, 03 Dec 2026 09:20:57 +1300</pubDate>
+      <description>Rosetta has been updated with a new version, 3.15-foss-2026. &lt;pre&gt;&lt;code&gt;module load Rosetta/3.15-foss-2026&lt;/code&gt;&lt;/pre&gt;</description>
+      <guid>A869</guid>
+      <link>https://docs.nesi.org.nz/Software/Available_Applications/?search=Rosetta</link>
+    </item>
+    <item>
+      <title>Default version of Rosetta has changed</title>
+      <category domain="type">defaultChanged</category>
+      <category domain="software">Rosetta</category>
+      <pubDate>Thu, 03 Dec 2026 09:20:57 +1300</pubDate>
+      <description>The default version of Rosetta has changed from 3.13-gimkl-2022a to 3.15-foss-2026, this is the version that will be loaded when you run &lt;code&gt;module load Rosetta&lt;/code&gt;.
+If you wish to continue using 3.13-gimkl-2022a in any of your scripts, make sure to change them to &lt;code&gt;module load Rosetta/3.13-gimkl-2022a&lt;/code&gt;</description>
+      <guid>A870</guid>
+      <link>https://docs.nesi.org.nz/Software/Available_Applications/?search=Rosetta</link>
+    </item>
     <item>
       <title>UPCXX has been added.</title>
       <category domain="type">softwareAdded</category>
