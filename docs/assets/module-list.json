@@ -12125,7 +12125,7 @@
                 "server": "MATLAB@uow",
                 "server_polling": true,
                 "server_type": "FLEXlm",
-                "server_uptime": 0.5,
+                "server_uptime": 1.0,
                 "server_version": "",
                 "features": []
             },
