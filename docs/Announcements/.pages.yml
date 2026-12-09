@@ -1,6 +1,7 @@
 ---
 # No "*" here on purpose: seasonal notices are left out of the nav. Add new announcements to this list.
 nav:
+  - HPC_Platform_Migration.md
   - AI_Agent_Rules.md
   - Debug_QoS_Change.md
   - New_HPC_Portal

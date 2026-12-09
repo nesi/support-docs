@@ -3,7 +3,10 @@
     <meta name="google-site-verification" content="hT0t7vC46uWT3twrVxIWgfI_JSgGIKTUHQyWoeWsqgo" />
     {{ super() }}
 {% endblock %}
-
+{% block announce %}
+    REANNZ HPC platform migration dates confirmed: 7-14 January 2027.
+    <a href="{{ 'Announcements/HPC_Platform_Migration/' | url }}">Details</a>.
+{% endblock %}
 {% block site_nav %}
     {% if nav %}
         {% if page.meta and page.meta.hide %}
