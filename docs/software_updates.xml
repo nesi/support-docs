@@ -7,8 +7,27 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 11:20:40 +1300</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 09:21:09 +1300</lastBuildDate>
     <atom:link href="http://docs.nesi.org.nz/software_updates.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>globus-compute-endpoint/4.22.0-foss-2026-Python-3.14.4 added.</title>
+      <category domain="type">versionAdded</category>
+      <category domain="software">globus-compute-endpoint</category>
+      <pubDate>Wed, 09 Dec 2026 09:21:09 +1300</pubDate>
+      <description>globus-compute-endpoint has been updated with a new version, 4.22.0-foss-2026-Python-3.14.4. &lt;pre&gt;&lt;code&gt;module load globus-compute-endpoint/4.22.0-foss-2026-Python-3.14.4&lt;/code&gt;&lt;/pre&gt;</description>
+      <guid>A872</guid>
+      <link>https://docs.nesi.org.nz/Software/Available_Applications/?search=globus-compute-endpoint</link>
+    </item>
+    <item>
+      <title>Default version of globus-compute-endpoint has changed</title>
+      <category domain="type">defaultChanged</category>
+      <category domain="software">globus-compute-endpoint</category>
+      <pubDate>Wed, 09 Dec 2026 09:21:09 +1300</pubDate>
+      <description>The default version of globus-compute-endpoint has changed from 4.5.0-foss-2023a-Python-3.11.6 to 4.22.0-foss-2026-Python-3.14.4, this is the version that will be loaded when you run &lt;code&gt;module load globus-compute-endpoint&lt;/code&gt;.
+If you wish to continue using 4.5.0-foss-2023a-Python-3.11.6 in any of your scripts, make sure to change them to &lt;code&gt;module load globus-compute-endpoint/4.5.0-foss-2023a-Python-3.11.6&lt;/code&gt;</description>
+      <guid>A873</guid>
+      <link>https://docs.nesi.org.nz/Software/Available_Applications/?search=globus-compute-endpoint</link>
+    </item>
     <item>
       <title>MetaHipMer2 has been added.</title>
       <category domain="type">softwareAdded</category>
