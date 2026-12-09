@@ -161,6 +161,8 @@ objectives, prerequisites, the lesson with a quiz per objective, keypoints, and 
 
 - Announcements go in `docs/Announcements/`. Its `.pages.yml` lists every page explicitly (there is no `"*"`),
   so add the new page to the `nav` list or it will not appear. Tag them `announcement`.
+- The site-wide banner is the `announce` block in `overrides/main.html`, which is outside `docs/`.
+  If an announcement needs a banner, give the user the text and link and point them to [Site Banner](docs/NEWPAGE.md#site-banner).
 - Release notes go in the release notes folder next to the product they describe
   (for example `docs/Getting_Started/my-nesi-org-nz/Release_Notes_my-nesi-org-nz/`). Copy the front matter of the latest release note there:
   tag `release_notes`, the version in the title, and the same `search` settings.
