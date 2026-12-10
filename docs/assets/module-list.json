@@ -5370,7 +5370,7 @@
         "network_licences": [],
         "default": "2025.06",
         "default_type": "latest",
-        "last_updated": 1785446377,
+        "last_updated": 1795687421,
         "modulefile_text": "",
         "module_path": "/opt/nesi/lmod/generic/EESSI/2025.06.lua",
         "force_hide": false,
