@@ -10,6 +10,7 @@ nav:
   - Globus
   - Data_Transfer_Using_MobaXterm.md
   - Data_Transfer_Using_WinSCP.md
+  - Data_Transfer_Using_FileZilla.md
   - File_Managers.md
   - VSCode.md
   - "*"

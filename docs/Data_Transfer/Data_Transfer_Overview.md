@@ -29,6 +29,7 @@ For transferring data using specific tools, see:
 
 * [File transfer using MobaXterm (Windows)](./Data_Transfer_Using_MobaXterm.md)
 * [File transfer using WinSCP (Windows)](./Data_Transfer_Using_WinSCP.md)
+* [File transfer using FileZilla (Windows/MacOS/Linux)](./Data_Transfer_Using_FileZilla.md)
 * [File transfer using VSCode (Windows/MacOS/Linux)](./VSCode.md)
 * [Connecting with the default file manager (Ubuntu Desktop)](./File_Managers.md)
 
