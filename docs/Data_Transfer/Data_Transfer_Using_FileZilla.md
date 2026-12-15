@@ -106,6 +106,8 @@ You are now connected to Mahuika.
 
 The left side of the FileZilla window shows the files on your computer, and the right side shows the files on Mahuika.
 
+![FileZilla main window, with the files on your computer on the left, the files on Mahuika on the right, and the transfer queue at the bottom](../assets/images/Data_Transfer_FileZilla_12.png)
+
 - To go to a directory on Mahuika, type its path in the _Remote site:_ box and press <kbd>Enter</kbd>, for example `/nesi/project/nesi99991` or `/nesi/nobackup/nesi99991`.
   Replace `nesi99991` with your project code.
 - To upload, drag files or directories from the left side to the right side.
