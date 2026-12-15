@@ -44,6 +44,8 @@ The installer can offer to install other software as well. You do not need it, s
     FileZilla uses the generic proxy for every server you connect to.
     To connect to a server other than Mahuika, set _Type of generic proxy_ back to `None` first.
 
+For more about the generic proxy settings, see [How to Use a Proxy Server](https://filezillapro.com/docs/v3/faq/proxy-server/) in the FileZilla Pro documentation.
+
 ### Add a Mahuika site
 
 1. Click the _Site Manager_ button at the left of the toolbar.
