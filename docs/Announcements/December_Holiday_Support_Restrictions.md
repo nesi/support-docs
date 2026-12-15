@@ -71,7 +71,7 @@ Our online Office Hours are taking a break over the Christmas holidays, but our 
 - 16 December, 9:00 a.m. – Our final Office Hours for 2026
 - 06 January, 9:00 a.m. – Office Hours resume in 2027 
 
-[View Office Hours details in our Getting Help section](Getting_Started/Getting_Help/Weekly_Online_Office_Hours.md).
+[View Office Hours details in our Getting Help section](../Getting_Started/Getting_Help/Weekly_Online_Office_Hours.md).
 
 ## Reminder: Mahuika outage Jan 7-14
 
