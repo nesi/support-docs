@@ -7,8 +7,46 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 09:21:09 +1300</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 09:21:03 +1300</lastBuildDate>
     <atom:link href="http://docs.nesi.org.nz/software_updates.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>ImageMagick/7.1.2-38-GCCcore-15.2.0 added.</title>
+      <category domain="type">versionAdded</category>
+      <category domain="software">ImageMagick</category>
+      <pubDate>Wed, 16 Dec 2026 09:21:03 +1300</pubDate>
+      <description>ImageMagick has been updated with a new version, 7.1.2-38-GCCcore-15.2.0. &lt;pre&gt;&lt;code&gt;module load ImageMagick/7.1.2-38-GCCcore-15.2.0&lt;/code&gt;&lt;/pre&gt;</description>
+      <guid>A874</guid>
+      <link>https://docs.nesi.org.nz/Software/Available_Applications/?search=ImageMagick</link>
+    </item>
+    <item>
+      <title>Default version of ImageMagick has changed</title>
+      <category domain="type">defaultChanged</category>
+      <category domain="software">ImageMagick</category>
+      <pubDate>Wed, 16 Dec 2026 09:21:03 +1300</pubDate>
+      <description>The default version of ImageMagick has changed from 7.0.9-5-GCCcore-9.2.0 to 7.1.2-38-GCCcore-15.2.0, this is the version that will be loaded when you run &lt;code&gt;module load ImageMagick&lt;/code&gt;.
+If you wish to continue using 7.0.9-5-GCCcore-9.2.0 in any of your scripts, make sure to change them to &lt;code&gt;module load ImageMagick/7.0.9-5-GCCcore-9.2.0&lt;/code&gt;</description>
+      <guid>A875</guid>
+      <link>https://docs.nesi.org.nz/Software/Available_Applications/?search=ImageMagick</link>
+    </item>
+    <item>
+      <title>LittleCMS/2.19.1-GCCcore-15.2.0 added.</title>
+      <category domain="type">versionAdded</category>
+      <category domain="software">LittleCMS</category>
+      <pubDate>Wed, 16 Dec 2026 09:21:03 +1300</pubDate>
+      <description>LittleCMS has been updated with a new version, 2.19.1-GCCcore-15.2.0. &lt;pre&gt;&lt;code&gt;module load LittleCMS/2.19.1-GCCcore-15.2.0&lt;/code&gt;&lt;/pre&gt;</description>
+      <guid>A876</guid>
+      <link>https://docs.nesi.org.nz/Software/Available_Applications/?search=LittleCMS</link>
+    </item>
+    <item>
+      <title>Default version of LittleCMS has changed</title>
+      <category domain="type">defaultChanged</category>
+      <category domain="software">LittleCMS</category>
+      <pubDate>Wed, 16 Dec 2026 09:21:03 +1300</pubDate>
+      <description>The default version of LittleCMS has changed from 2.16-GCC-12.3.0 to 2.19.1-GCCcore-15.2.0, this is the version that will be loaded when you run &lt;code&gt;module load LittleCMS&lt;/code&gt;.
+If you wish to continue using 2.16-GCC-12.3.0 in any of your scripts, make sure to change them to &lt;code&gt;module load LittleCMS/2.16-GCC-12.3.0&lt;/code&gt;</description>
+      <guid>A877</guid>
+      <link>https://docs.nesi.org.nz/Software/Available_Applications/?search=LittleCMS</link>
+    </item>
     <item>
       <title>globus-compute-endpoint/4.22.0-foss-2026-Python-3.14.4 added.</title>
       <category domain="type">versionAdded</category>

@@ -1,7 +1,3 @@
-## ABAQUS:
-
-Finite Element Analysis software for modeling, visualization and best-in-class implicit and explicit dynamics FEA.
-
 ## ABRicate:
 
 Mass screening of contigs for antimicrobial and virulence genes
@@ -186,6 +182,12 @@ multiple compute units.
 ## AutoDock_Vina:
 
 AutoDock Vina is an open-source program for doing molecular docking.
+
+## Autocycler:
+
+Autocycler is a tool for generating consensus long-read
+assemblies for bacterial genomes.  It is the successor to Trycycler, and for
+most users, I recommend Autocycler over Trycycler.
 
 ## Avogadro2:
 
@@ -560,6 +562,10 @@ Cytoscape is an open source software platform for visualizing molecular interact
 ## D-Genies:
 
 D-Genies also allows to display dot plots from other aligners by uploading their PAF or MAF alignment file.
+
+## DAGMC:
+
+Direct Accelerated Geometry Monte Carlo (DAGMC) is a software package that allows users to perform Monte Carlo radiation transport directly on CAD models.
 
 ## DAS_Tool:
 
@@ -945,10 +951,6 @@ GMT is an open source collection of about 80 command-line tools for manipulating
  to artificially illuminated surfaces and 3D perspective views; the GMT supplements add another
  40 more specialized and discipline-specific tools.
 
-## GOLD:
-
-A genetic algorithm for docking flexible ligands into protein binding sites
-
 ## GPAW:
 
 GPAW is a density-functional theory (DFT) Python code based on the projector-augmented wave (PAW)
@@ -1202,7 +1204,7 @@ Intelligent Storage Acceleration Library
 
 ## ImageMagick:
 
-Create, edit, compose, or convert bitmap images
+ImageMagick is a software suite to create, edit, compose, or convert bitmap images
 
 ## Infernal:
 
@@ -1406,7 +1408,8 @@ Tool that accurately maps annotations in GFF or GTF between assemblies of the sa
 
 ## LittleCMS:
 
-Color management engine.
+Little CMS intends to be an OPEN SOURCE small-footprint color management engine,
+ with special focus on accuracy and performance.
 
 ## LongStitch:
 
@@ -1471,6 +1474,12 @@ multilevel recursive-bisection, multilevel k-way, and multi-constraint partition
 ## MMseqs2:
 
 MMseqs2: ultra fast and sensitive search and clustering suite
+
+## MOAB:
+
+The Mesh-Oriented datABase (MOAB) is a component for representing and evaluating mesh
+data. MOAB can store and represent structured and unstructured meshes consisting of elements in the
+finite element zoo, including polygons and polyhedra.
 
 ## MPFR:
 
@@ -1567,6 +1576,10 @@ MetaEuk is a modular toolkit designed for large-scale gene discovery and annotat
 ## MetaGeneAnnotator:
 
 MetaGeneAnnotator is a gene-finding program for prokaryote and phage.
+
+## MetaHipMer2:
+
+Assessing the quality of metagenome-derived genome bins using machine learning
 
 ## MetaPhlAn:
 
@@ -1920,6 +1933,14 @@ PAPI provides the tool designer and application engineer with a consistent inter
  In addition Component PAPI provides access to a collection of components
  that expose performance measurement opportunites across the hardware and software stack.
 
+## PCAngsd:
+
+Framework for analyzing low-depth next-generation sequencing (NGS) data in
+heterogeneous/structured populations using principal component analysis (PCA).
+Population structure is inferred from genotype likelihoods (e.g. from ANGSD) and used to
+estimate individual allele frequencies, call genotypes, estimate inbreeding coefficients,
+perform genome-wide selection scans, estimate admixture proportions and more.
+
 ## PCRE:
 
 The PCRE library is a set of functions that implement regular expression
@@ -2095,6 +2116,7 @@ This bundle includes PyQtWebEngine, a set of Python bindings for The Qt Companyâ
 
 Tensors and Dynamic neural networks in Python with strong GPU acceleration.
 PyTorch is a deep learning framework that puts Python first.
+This is a CPU-only build.
 
 ## PyTorch-Lightning:
 
@@ -2643,6 +2665,10 @@ This module adds the UCX CUDA support.
 
 UDUNITS supports conversion of unit specifications between formatted and binary forms,
  arithmetic manipulation of units, and conversion of values between compatible scales of measurement.
+
+## UPCXX:
+
+UPC++ is a parallel programming library for developing C++ applications with the Partitioned Global Address Space (PGAS) model.
 
 ## USEARCH:
 
