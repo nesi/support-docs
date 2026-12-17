@@ -95,6 +95,8 @@
       <p>This chat uses an AI model, double-check output.<br class="chat-disclaimer-break">
       <a href="${SUPPORT_MAILTO}">Contact Support</a>
       if you have feedback.</p>
+      <p>Questions are logged to improve the docs, so don't paste passwords or keys.
+      <a href="https://docs.nesi.org.nz/Policy/Privacy_Policy/">Privacy Policy</a></p>
     </div>
     <div id="chat-messages"
          class="chat-messages"
