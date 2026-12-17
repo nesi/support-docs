@@ -1,5 +1,3 @@
-*[ABAQUS's]: Finite Element Analysis software for modeling, visualization and best-in-class implicit and explicit dynamics FEA.
-*[ABAQUS]: Finite Element Analysis software for modeling, visualization and best-in-class implicit and explicit dynamics FEA.
 *[ABRicate's]: Mass screening of contigs for antimicrobial and virulence genes
 *[ABRicate]: Mass screening of contigs for antimicrobial and virulence genes
 *[ABySS's]: Assembly By Short Sequences - a de novo, parallel, paired-end sequence assembler
@@ -135,6 +133,12 @@ parallelizable LGA by processing ligand-receptor poses in parallel over
 multiple compute units.
 *[AutoDock_Vina's]: AutoDock Vina is an open-source program for doing molecular docking.
 *[AutoDock_Vina]: AutoDock Vina is an open-source program for doing molecular docking.
+*[Autocycler's]: Autocycler is a tool for generating consensus long-read
+assemblies for bacterial genomes.  It is the successor to Trycycler, and for
+most users, I recommend Autocycler over Trycycler.
+*[Autocycler]: Autocycler is a tool for generating consensus long-read
+assemblies for bacterial genomes.  It is the successor to Trycycler, and for
+most users, I recommend Autocycler over Trycycler.
 *[Avogadro2's]: Avogadro is an advanced molecule editor and visualizer designed for cross-platform
     use in computational chemistry, molecular modeling, bioinformatics, materials science,
     and related areas.
@@ -422,6 +426,8 @@ format.
  biological pathways and integrating these networks with annotations, gene expression profiles and other state data.
 *[D-Genies's]: D-Genies also allows to display dot plots from other aligners by uploading their PAF or MAF alignment file.
 *[D-Genies]: D-Genies also allows to display dot plots from other aligners by uploading their PAF or MAF alignment file.
+*[DAGMC's]: Direct Accelerated Geometry Monte Carlo (DAGMC) is a software package that allows users to perform Monte Carlo radiation transport directly on CAD models.
+*[DAGMC]: Direct Accelerated Geometry Monte Carlo (DAGMC) is a software package that allows users to perform Monte Carlo radiation transport directly on CAD models.
 *[DAS_Tool's]: DAS Tool is an automated method that integrates the results of a flexible number of binning
  algorithms to calculate an optimized, non-redundant set of bins from a single assembly.
 *[DAS_Tool]: DAS Tool is an automated method that integrates the results of a flexible number of binning
@@ -727,8 +733,6 @@ FreeSurfer contains a fully automatic structural imaging stream for processing c
  etc.) and producing PostScript illustrations ranging from simple x-y plots via contour maps
  to artificially illuminated surfaces and 3D perspective views; the GMT supplements add another
  40 more specialized and discipline-specific tools.
-*[GOLD's]: A genetic algorithm for docking flexible ligands into protein binding sites
-*[GOLD]: A genetic algorithm for docking flexible ligands into protein binding sites
 *[GPAW's]: GPAW is a density-functional theory (DFT) Python code based on the projector-augmented wave (PAW)
  method and the atomic simulation environment (ASE). It uses real-space uniform grids and multigrid methods or
  atom-centered basis-functions.
@@ -944,8 +948,8 @@ ability to run multiple similar jobs - much like a Hydra with multiple heads.
 *[IRkernel]: R packages for providing R kernel for Jupyter.
 *[ISA-L's]: Intelligent Storage Acceleration Library
 *[ISA-L]: Intelligent Storage Acceleration Library
-*[ImageMagick's]: Create, edit, compose, or convert bitmap images
-*[ImageMagick]: Create, edit, compose, or convert bitmap images
+*[ImageMagick's]: ImageMagick is a software suite to create, edit, compose, or convert bitmap images
+*[ImageMagick]: ImageMagick is a software suite to create, edit, compose, or convert bitmap images
 *[Infernal's]: Infernal ('INFERence of RNA ALignment') is for searching DNA sequence databases
 for RNA structure and sequence similarities.
 *[Infernal]: Infernal ('INFERence of RNA ALignment') is for searching DNA sequence databases
@@ -1118,8 +1122,10 @@ optimizer, along with code generation support.
  matrix elements (integrals) over Cartesian Gaussian functions used in modern atomic and molecular theory.
 *[Liftoff's]: Tool that accurately maps annotations in GFF or GTF between assemblies of the same, or closely-related species.
 *[Liftoff]: Tool that accurately maps annotations in GFF or GTF between assemblies of the same, or closely-related species.
-*[LittleCMS's]: Color management engine.
-*[LittleCMS]: Color management engine.
+*[LittleCMS's]: Little CMS intends to be an OPEN SOURCE small-footprint color management engine,
+ with special focus on accuracy and performance.
+*[LittleCMS]: Little CMS intends to be an OPEN SOURCE small-footprint color management engine,
+ with special focus on accuracy and performance.
 *[LongStitch's]: A genome assembly correction and scaffolding pipeline using long reads
 *[LongStitch]: A genome assembly correction and scaffolding pipeline using long reads
 *[M4's]: GNU M4 is an implementation of the traditional Unix macro processor. It is mostly SVR4 compatible
@@ -1176,6 +1182,12 @@ and producing fill reducing orderings for sparse matrices. The algorithms implem
 multilevel recursive-bisection, multilevel k-way, and multi-constraint partitioning schemes.
 *[MMseqs2's]: MMseqs2: ultra fast and sensitive search and clustering suite
 *[MMseqs2]: MMseqs2: ultra fast and sensitive search and clustering suite
+*[MOAB's]: The Mesh-Oriented datABase (MOAB) is a component for representing and evaluating mesh
+data. MOAB can store and represent structured and unstructured meshes consisting of elements in the
+finite element zoo, including polygons and polyhedra.
+*[MOAB]: The Mesh-Oriented datABase (MOAB) is a component for representing and evaluating mesh
+data. MOAB can store and represent structured and unstructured meshes consisting of elements in the
+finite element zoo, including polygons and polyhedra.
 *[MPFR's]: The MPFR library is a C library for multiple-precision 
  floating-point computations with correct rounding.
 *[MPFR]: The MPFR library is a C library for multiple-precision 
@@ -1253,6 +1265,8 @@ central piece of information.
  metagenomic contigs.
 *[MetaGeneAnnotator's]: MetaGeneAnnotator is a gene-finding program for prokaryote and phage.
 *[MetaGeneAnnotator]: MetaGeneAnnotator is a gene-finding program for prokaryote and phage.
+*[MetaHipMer2's]: Assessing the quality of metagenome-derived genome bins using machine learning
+*[MetaHipMer2]: Assessing the quality of metagenome-derived genome bins using machine learning
 *[MetaPhlAn's]: MetaPhlAn is a computational tool for profiling the composition of microbial
  communities (Bacteria, Archaea, Eukaryotes and Viruses) from metagenomic shotgun sequencing
  data (i.e. not 16S) with species-level. With the newly added StrainPhlAn module, it is now
@@ -1530,6 +1544,16 @@ read whole-slide images (also known as virtual slides).
  software engineers to see, in near real time, the relation between software performance and processor events.
  In addition Component PAPI provides access to a collection of components
  that expose performance measurement opportunites across the hardware and software stack.
+*[PCAngsd's]: Framework for analyzing low-depth next-generation sequencing (NGS) data in
+heterogeneous/structured populations using principal component analysis (PCA).
+Population structure is inferred from genotype likelihoods (e.g. from ANGSD) and used to
+estimate individual allele frequencies, call genotypes, estimate inbreeding coefficients,
+perform genome-wide selection scans, estimate admixture proportions and more.
+*[PCAngsd]: Framework for analyzing low-depth next-generation sequencing (NGS) data in
+heterogeneous/structured populations using principal component analysis (PCA).
+Population structure is inferred from genotype likelihoods (e.g. from ANGSD) and used to
+estimate individual allele frequencies, call genotypes, estimate inbreeding coefficients,
+perform genome-wide selection scans, estimate admixture proportions and more.
 *[PCRE's]: The PCRE library is a set of functions that implement regular expression
  pattern matching using the same syntax and semantics as Perl 5.
 *[PCRE]: The PCRE library is a set of functions that implement regular expression
@@ -1669,8 +1693,10 @@ This bundle includes PyQtWebEngine, a set of Python bindings for The Qt Companyâ
 This bundle includes PyQtWebEngine, a set of Python bindings for The Qt Companyâ€™s Qt WebEngine framework.
 *[PyTorch's]: Tensors and Dynamic neural networks in Python with strong GPU acceleration.
 PyTorch is a deep learning framework that puts Python first.
+This is a CPU-only build.
 *[PyTorch]: Tensors and Dynamic neural networks in Python with strong GPU acceleration.
 PyTorch is a deep learning framework that puts Python first.
+This is a CPU-only build.
 *[PyTorch-Lightning's]: PyTorch Lightning is the lightweight PyTorch wrapper for ML researchers.
 *[PyTorch-Lightning]: PyTorch Lightning is the lightweight PyTorch wrapper for ML researchers.
 *[Python's]: Python is a programming language that lets you work more quickly and integrate your systems more effectively.
@@ -2063,6 +2089,8 @@ This module adds the UCX CUDA support.
  arithmetic manipulation of units, and conversion of values between compatible scales of measurement.
 *[UDUNITS]: UDUNITS supports conversion of unit specifications between formatted and binary forms,
  arithmetic manipulation of units, and conversion of values between compatible scales of measurement.
+*[UPCXX's]: UPC++ is a parallel programming library for developing C++ applications with the Partitioned Global Address Space (PGAS) model.
+*[UPCXX]: UPC++ is a parallel programming library for developing C++ applications with the Partitioned Global Address Space (PGAS) model.
 *[USEARCH's]: USEARCH is a unique sequence analysis tool which offers search and clustering algorithms that are
  often orders of magnitude faster than BLAST.
 *[USEARCH]: USEARCH is a unique sequence analysis tool which offers search and clustering algorithms that are

@@ -102,6 +102,8 @@ AutoDock-GPU's
 AutoDock-GPU
 AutoDock_Vina's
 AutoDock_Vina
+Autocycler's
+Autocycler
 Avogadro2's
 Avogadro2
 BAM
@@ -287,6 +289,8 @@ Cytoscape's
 Cytoscape
 D-Genies's
 D-Genies
+DAGMC's
+DAGMC
 DAS_Tool's
 DAS_Tool
 DB's
@@ -433,6 +437,7 @@ File-Rename's
 File-Rename
 FileSender's
 FileSender
+FileZilla
 Filtlong's
 Filtlong
 FimTyper's
@@ -794,6 +799,8 @@ MMseqs2
 MNDO
 MNIST
 MNase
+MOAB's
+MOAB
 MPFR's
 MPFR
 MPI
@@ -841,6 +848,8 @@ MetaEuk's
 MetaEuk
 MetaGeneAnnotator's
 MetaGeneAnnotator
+MetaHipMer2's
+MetaHipMer2
 MetaPhlAn's
 MetaPhlAn
 MetaPhlAn2's
@@ -1025,6 +1034,8 @@ PAML's
 PAML
 PAPI's
 PAPI
+PCAngsd's
+PCAngsd
 PCIe
 PCRE's
 PCRE
@@ -1414,6 +1425,8 @@ UDF
 UDUNITS's
 UDUNITS
 UI
+UPCXX's
+UPCXX
 USEARCH's
 USEARCH
 UTF
