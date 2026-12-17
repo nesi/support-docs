@@ -421,6 +421,37 @@ Finally a `postrequisite` admonition pointing to the next page.
 
 Repeat things three + times (objective, lesson, quiz, keypoints).
 
+## Announcements
+
+Use an announcement for anything only true for a short time, such as an outage or a change to the platform.
+
+### Announcement Page
+
+1. Create the page in `docs/Announcements/`, with the `announcement` tag and a dated, specific title.
+2. Add it to the `nav` list in `docs/Announcements/.pages.yml`.
+   That file has no `"*"`, so a page left out of the list is built but does not appear in the nav.
+3. Once the announcement is over, remove it from the `nav` list. Keep the page itself, as other pages and emails may link to it.
+
+### Site Banner
+
+For important announcements, add a banner to the top of every page.
+The banner is set in the `announce` block of [`overrides/main.html`](https://github.com/nesi/support-docs/blob/main/overrides/main.html):
+
+```html
+{% raw %}{% block announce %}
+    REANNZ HPC platform migration dates confirmed: 7-14 January 2027.
+    <a href="{{ 'Announcements/HPC_Platform_Migration/' | url }}">Details</a>.
+{% endblock %}{% endraw %}
+```
+
+- Keep it to one sentence and a link to the announcement page.
+- Write the link as the page's URL path piped through `url`, as above, so it works on the preview site as well as on the live site.
+- Readers can close the banner. Changing the text shows it again to everyone who closed it.
+- Only one banner can show at a time.
+- Delete the whole block once the announcement is over.
+
+Template changes are not picked up by the live preview, so restart `mkdocs serve` to see the banner.
+
 ## Accessibility Standards
 
 - [NZ spec](https://www.digital.govt.nz/standards-and-guidance/nz-government-web-standards/web-accessibility-standard-1-1/)

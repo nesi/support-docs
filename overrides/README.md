@@ -79,13 +79,12 @@ The following files have been overridden/added.
 Top level is for complete pages and can be specified in a pages frontmatter under `template:`.
 
 [`supported_apps.html`](supported_apps.html): Added. Custom template for supported apps page. Should only be used there.
-[`main.html`](main.html): OVERRIDDEN. Needed to include custom banner, [`partials/concept_banner.html`](partials/concept_banner.html).
+[`main.html`](main.html): OVERRIDDEN. Sets the site-wide announcement banner (`announce` block, see [Site Banner](../docs/NEWPAGE.md#site-banner)), the support request button in the nav, and page status headers.
 
 Partials are templates expected to be used as an include to another template.
 
 `partials`
 [`partials/app_header.html`](partials/app_header.html): ADDED, For use in pages documenting a application that is in [modules-list.json](../docs/assets/module-list.json). Would like to move away from this.
-[`partials/concept_banner.htm`](partials/concept_banner.html): ADDED, Banner notification, indluded in header.
 [`partials/footer.html`](partials/footer.html): OVERRIDDEN, Custom NeSI footer. Would like to include a `super()` in there somewhere.
 [`partials/glossary.html`](partials/glossary.html): ADDED, Under construction.
 [`partials/header.html`](partials/header.html): OVERRIDDEN, To make NeSI logo in nav a link to home. Would really like to remove this
