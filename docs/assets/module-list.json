@@ -3545,6 +3545,46 @@
         "force_hide": false,
         "force_show": false
     },
+    "code_aster": {
+        "description": "code_aster is a finite element solver for structural and thermomechanical analysis\n (EDF R&D). This build includes MFront (TFEL) and MGIS for material behaviours. Run studies with run_aster.",
+        "domains": [],
+        "extensions": [],
+        "licence_type": "",
+        "homepage": "https://www.code-aster.org",
+        "support": "",
+        "versions": [
+            "17.5.14-foss-2026"
+        ],
+        "admin_list": [],
+        "network_licences": [],
+        "default": "17.5.14-foss-2026",
+        "default_type": "latest",
+        "last_updated": 1797545193,
+        "modulefile_text": "",
+        "module_path": "/opt/nesi/zen3/modules/all/code_aster/17.5.14-foss-2026.lua",
+        "force_hide": false,
+        "force_show": false
+    },
+    "code_saturne": {
+        "description": "code_saturne is EDF's general-purpose computational fluid dynamics (CFD) software for\n incompressible and expandable flows, with or without heat transfer and turbulence. Built with MPI, OpenMP,\n MED, PT-Scotch, ParMETIS and PETSc; no GUI. Run cases with the code_saturne command.",
+        "domains": [],
+        "extensions": [],
+        "licence_type": "",
+        "homepage": "https://www.code-saturne.org",
+        "support": "",
+        "versions": [
+            "9.2.0-foss-2026"
+        ],
+        "admin_list": [],
+        "network_licences": [],
+        "default": "9.2.0-foss-2026",
+        "default_type": "latest",
+        "last_updated": 1797557702,
+        "modulefile_text": "",
+        "module_path": "/opt/nesi/zen3/modules/all/code_saturne/9.2.0-foss-2026.lua",
+        "force_hide": false,
+        "force_show": false
+    },
     "compleasm": {
         "description": "compleasm: A tool for assessing genome assembly completeness using BUSCO-style\nlineage markers. Compleasm is a fast tool that integrates miniprot and HMMER for\ncomprehensive completeness assessment of genome assemblies.\nInstalled via conda (conda-forge + bioconda) following the upstream conda installation guide.",
         "domains": [
@@ -8764,15 +8804,16 @@
             "2.24.0-intel-2022a",
             "2.28.0-foss-2023a",
             "2.28.0-iofbf-2023a",
-            "3.2.0-gimkl-2022a"
+            "3.2.0-gimkl-2022a",
+            "3.2.1-foss-2026"
         ],
         "admin_list": [],
         "network_licences": [],
-        "default": "3.2.0-gimkl-2022a",
+        "default": "3.2.1-foss-2026",
         "default_type": "latest",
-        "last_updated": 1790990004,
+        "last_updated": 1797486958,
         "modulefile_text": "",
-        "module_path": "/opt/nesi/zen3/modules/all/Hypre/3.2.0-gimkl-2022a.lua",
+        "module_path": "/opt/nesi/zen3/modules/all/Hypre/3.2.1-foss-2026.lua",
         "force_hide": false,
         "force_show": false
     },
@@ -12506,6 +12547,26 @@
         "force_hide": false,
         "force_show": false
     },
+    "MED": {
+        "description": "MED-fichier (Modelisation et Echanges de Donnees) is a library to store and exchange meshed data\n and computation results, based on HDF5. Includes the Python bindings (med module).",
+        "domains": [],
+        "extensions": [],
+        "licence_type": "",
+        "homepage": "https://www.salome-platform.org/",
+        "support": "",
+        "versions": [
+            "5.0.0-foss-2026"
+        ],
+        "admin_list": [],
+        "network_licences": [],
+        "default": "5.0.0-foss-2026",
+        "default_type": "latest",
+        "last_updated": 1797488560,
+        "modulefile_text": "",
+        "module_path": "/opt/nesi/zen3/modules/all/MED/5.0.0-foss-2026.lua",
+        "force_hide": false,
+        "force_show": false
+    },
     "medaka": {
         "description": "Medaka is a tool to create a consensus sequence from nanopore sequencing data.",
         "domains": [
@@ -13318,7 +13379,7 @@
         "force_show": false
     },
     "Mmg": {
-        "description": "Mmg is an open source software for simplicial remeshing. It provides 3 applications and 4 libraries:\nthe mmg2d application and the libmmg2d library: adaptation and optimization of a two-dimensional\ntriangulation and generation of a triangulation from a set of points or from given boundary edges\nthe mmgs application and the libmmgs library: adaptation and optimization of a surface triangulation\nand isovalue discretization the mmg3d application and the libmmg3d library: adaptation and optimization\nof a tetrahedral mesh and implicit domain meshing the libmmg library gathering the libmmg2d,\nlibmmgs and libmmg3d libraries.",
+        "description": "Mmg is open source software for simplicial remeshing: adaptation and optimisation of 2D triangulations\n (mmg2d), surface triangulations (mmgs) and tetrahedral meshes (mmg3d), as applications and libraries.",
         "domains": [],
         "extensions": [],
         "licence_type": "",
@@ -13327,15 +13388,16 @@
         "versions": [
             "5.7.2-foss-2023a",
             "5.7.2-iofbf-2023a",
-            "5.8.0-gimpi-2022a"
+            "5.8.0-gimpi-2022a",
+            "5.8.0-gompi-2026"
         ],
         "admin_list": [],
         "network_licences": [],
-        "default": "5.8.0-gimpi-2022a",
+        "default": "5.8.0-gompi-2026",
         "default_type": "latest",
-        "last_updated": 1790989881,
+        "last_updated": 1797502014,
         "modulefile_text": "",
-        "module_path": "/opt/nesi/zen3/modules/all/Mmg/5.8.0-gimpi-2022a.lua",
+        "module_path": "/opt/nesi/zen3/modules/all/Mmg/5.8.0-gompi-2026.lua",
         "force_hide": false,
         "force_show": false
     },
@@ -13791,7 +13853,7 @@
         ],
         "extensions": [],
         "licence_type": "",
-        "homepage": "https://graal.ens-lyon.fr/MUMPS/",
+        "homepage": "https://mumps-solver.org",
         "support": "",
         "versions": [
             "4.10.0-gimkl-2020a-metis-4.0.3",
@@ -13801,15 +13863,16 @@
             "5.6.1-foss-2023a-plain",
             "5.6.1-foss-2023a",
             "5.6.1-intel-2022a",
-            "5.6.1-iofbf-2023a"
+            "5.6.1-iofbf-2023a",
+            "5.9.2-foss-2026"
         ],
         "admin_list": [],
         "network_licences": [],
-        "default": "5.6.1-iofbf-2023a",
+        "default": "5.9.2-foss-2026",
         "default_type": "latest",
-        "last_updated": 1773659678,
+        "last_updated": 1797501796,
         "modulefile_text": "",
-        "module_path": "/opt/nesi/zen3/modules/all/MUMPS/5.6.1-iofbf-2023a.lua",
+        "module_path": "/opt/nesi/zen3/modules/all/MUMPS/5.9.2-foss-2026.lua",
         "force_hide": false,
         "force_show": false
     },
@@ -16016,27 +16079,28 @@
         "force_show": false
     },
     "ParMETIS": {
-        "description": "ParMETIS is an MPI-based parallel library that implements a variety of algorithms for partitioning unstructured graphs,\n meshes, and for computing fill-reducing orderings of sparse matrices. ParMETIS extends the functionality provided by METIS and includes\n routines that are especially suited for parallel AMR computations and large scale numerical simulations. The algorithms implemented in\n ParMETIS are based on the parallel multilevel k-way graph-partitioning, adaptive repartitioning, and parallel multi-constrained partitioning\n schemes.",
+        "description": "ParMETIS is an MPI-based parallel library that implements a variety of algorithms for partitioning\n unstructured graphs, meshes, and for computing fill-reducing orderings of sparse matrices. ParMETIS extends the\n functionality provided by METIS and includes routines that are especially suited for parallel AMR computations and\n large scale numerical simulations. The algorithms implemented in ParMETIS are based on the parallel multilevel k-way\n graph-partitioning, adaptive repartitioning, and parallel multi-constrained partitioning schemes.",
         "domains": [
             "mathematics"
         ],
         "extensions": [],
         "licence_type": "",
-        "homepage": "http://glaros.dtc.umn.edu/gkhome/metis/parmetis/overview",
+        "homepage": "https://karypis.github.io/glaros/projects/gp.html",
         "support": "",
         "versions": [
             "4.0.3-foss-2023a",
             "4.0.3-gimpi-2018b",
             "4.0.3-gimpi-2020a",
-            "4.0.3-gimpi-2022a"
+            "4.0.3-gimpi-2022a",
+            "4.0.3-gompi-2026"
         ],
         "admin_list": [],
         "network_licences": [],
-        "default": "4.0.3-gimpi-2022a",
+        "default": "4.0.3-gompi-2026",
         "default_type": "latest",
-        "last_updated": 1740132632,
+        "last_updated": 1797500629,
         "modulefile_text": "",
-        "module_path": "/opt/nesi/CS400_centos7_bdw/modules/all/ParMETIS/4.0.3-gimpi-2022a.lua",
+        "module_path": "/opt/nesi/zen3/modules/all/ParMETIS/4.0.3-gompi-2026.lua",
         "force_hide": false,
         "force_show": false
     },
@@ -16709,22 +16773,43 @@
         "domains": [],
         "extensions": [],
         "licence_type": "",
-        "homepage": "http://www.mcs.anl.gov/petsc",
+        "homepage": "https://petsc.org",
         "support": "",
         "versions": [
             "3.9.3-gimkl-2018b",
             "3.18.4-intel-2022a",
             "3.19-foss-2023a",
             "3.19-gimkl-2022a",
-            "3.19-iofbf-2023a"
+            "3.19-iofbf-2023a",
+            "3.26.2-foss-2026"
         ],
         "admin_list": [],
         "network_licences": [],
-        "default": "3.19-iofbf-2023a",
+        "default": "3.26.2-foss-2026",
         "default_type": "latest",
-        "last_updated": 1773779015,
+        "last_updated": 1797540650,
         "modulefile_text": "",
-        "module_path": "/opt/nesi/zen3/modules/all/PETSc/3.19-iofbf-2023a.lua",
+        "module_path": "/opt/nesi/zen3/modules/all/PETSc/3.26.2-foss-2026.lua",
+        "force_hide": false,
+        "force_show": false
+    },
+    "petsc4py": {
+        "description": "petsc4py provides Python bindings for PETSc, the Portable, Extensible Toolkit for Scientific Computation.",
+        "domains": [],
+        "extensions": [],
+        "licence_type": "",
+        "homepage": "https://petsc.org/release/petsc4py",
+        "support": "",
+        "versions": [
+            "3.26.2-foss-2026-Python-3.14.4"
+        ],
+        "admin_list": [],
+        "network_licences": [],
+        "default": "3.26.2-foss-2026-Python-3.14.4",
+        "default_type": "latest",
+        "last_updated": 1797540875,
+        "modulefile_text": "",
+        "module_path": "/opt/nesi/zen3/modules/all/petsc4py/3.26.2-foss-2026-Python-3.14.4.lua",
         "force_hide": false,
         "force_show": false
     },
@@ -20668,15 +20753,16 @@
             "7.0.3-gimpi-2022a",
             "7.0.4-foss-2023a",
             "7.0.4-iompi-2023a",
-            "7.0.11-gimpi-2022a"
+            "7.0.11-gimpi-2022a",
+            "7.0.18-gompi-2026"
         ],
         "admin_list": [],
         "network_licences": [],
-        "default": "7.0.11-gimpi-2022a",
+        "default": "7.0.18-gompi-2026",
         "default_type": "latest",
-        "last_updated": 1790989656,
+        "last_updated": 1797499808,
         "modulefile_text": "",
-        "module_path": "/opt/nesi/zen3/modules/all/SCOTCH/7.0.11-gimpi-2022a.lua",
+        "module_path": "/opt/nesi/zen3/modules/all/SCOTCH/7.0.18-gompi-2026.lua",
         "force_hide": false,
         "force_show": false
     },
@@ -22040,6 +22126,26 @@
         "last_updated": 1740132634,
         "modulefile_text": "",
         "module_path": "/opt/nesi/CS400_centos7_bdw/modules/all/SuperLU/5.2.1-gimkl-2020a.lua",
+        "force_hide": false,
+        "force_show": false
+    },
+    "SuperLU_DIST": {
+        "description": "SuperLU is a general purpose library for the direct solution of large, sparse, nonsymmetric systems\n of linear equations on high performance machines.",
+        "domains": [],
+        "extensions": [],
+        "licence_type": "",
+        "homepage": "https://crd-legacy.lbl.gov/~xiaoye/SuperLU/",
+        "support": "",
+        "versions": [
+            "9.4.0-foss-2026"
+        ],
+        "admin_list": [],
+        "network_licences": [],
+        "default": "9.4.0-foss-2026",
+        "default_type": "latest",
+        "last_updated": 1797538824,
+        "modulefile_text": "",
+        "module_path": "/opt/nesi/zen3/modules/all/SuperLU_DIST/9.4.0-foss-2026.lua",
         "force_hide": false,
         "force_show": false
     },

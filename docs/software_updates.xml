@@ -7,8 +7,182 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 09:21:03 +1300</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 15:20:59 +1300</lastBuildDate>
     <atom:link href="http://docs.nesi.org.nz/software_updates.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>code_saturne has been added.</title>
+      <category domain="type">softwareAdded</category>
+      <category domain="software">code_saturne</category>
+      <pubDate>Fri, 18 Dec 2026 15:20:59 +1300</pubDate>
+      <description>code_saturne is EDF's general-purpose computational fluid dynamics (CFD) software for
+ incompressible and expandable flows, with or without heat transfer and turbulence. Built with MPI, OpenMP,
+ MED, PT-Scotch, ParMETIS and PETSc; no GUI. Run cases with the code_saturne command.
+https://www.code-saturne.org
+This new module can be loaded with &lt;pre&gt;&lt;code&gt;module load code_saturne/9.2.0-foss-2026&lt;/code&gt;&lt;/pre&gt;</description>
+      <guid>A894</guid>
+      <link>https://docs.nesi.org.nz/Software/Available_Applications/?search=code_saturne</link>
+    </item>
+    <item>
+      <title>code_aster has been added.</title>
+      <category domain="type">softwareAdded</category>
+      <category domain="software">code_aster</category>
+      <pubDate>Fri, 18 Dec 2026 11:20:46 +1300</pubDate>
+      <description>code_aster is a finite element solver for structural and thermomechanical analysis
+ (EDF R&amp;D). This build includes MFront (TFEL) and MGIS for material behaviours. Run studies with run_aster.
+https://www.code-aster.org
+This new module can be loaded with &lt;pre&gt;&lt;code&gt;module load code_aster/17.5.14-foss-2026&lt;/code&gt;&lt;/pre&gt;</description>
+      <guid>A893</guid>
+      <link>https://docs.nesi.org.nz/Software/Available_Applications/?search=code_aster</link>
+    </item>
+    <item>
+      <title>petsc4py has been added.</title>
+      <category domain="type">softwareAdded</category>
+      <category domain="software">petsc4py</category>
+      <pubDate>Fri, 18 Dec 2026 10:20:57 +1300</pubDate>
+      <description>petsc4py provides Python bindings for PETSc, the Portable, Extensible Toolkit for Scientific Computation.
+https://petsc.org/release/petsc4py
+This new module can be loaded with &lt;pre&gt;&lt;code&gt;module load petsc4py/3.26.2-foss-2026-Python-3.14.4&lt;/code&gt;&lt;/pre&gt;</description>
+      <guid>A890</guid>
+      <link>https://docs.nesi.org.nz/Software/Available_Applications/?search=petsc4py</link>
+    </item>
+    <item>
+      <title>PETSc/3.26.2-foss-2026 added.</title>
+      <category domain="type">versionAdded</category>
+      <category domain="software">PETSc</category>
+      <pubDate>Fri, 18 Dec 2026 10:20:57 +1300</pubDate>
+      <description>PETSc has been updated with a new version, 3.26.2-foss-2026. &lt;pre&gt;&lt;code&gt;module load PETSc/3.26.2-foss-2026&lt;/code&gt;&lt;/pre&gt;</description>
+      <guid>A891</guid>
+      <link>https://docs.nesi.org.nz/Software/Available_Applications/?search=PETSc</link>
+    </item>
+    <item>
+      <title>Default version of PETSc has changed</title>
+      <category domain="type">defaultChanged</category>
+      <category domain="software">PETSc</category>
+      <pubDate>Fri, 18 Dec 2026 10:20:57 +1300</pubDate>
+      <description>The default version of PETSc has changed from 3.19-iofbf-2023a to 3.26.2-foss-2026, this is the version that will be loaded when you run &lt;code&gt;module load PETSc&lt;/code&gt;.
+If you wish to continue using 3.19-iofbf-2023a in any of your scripts, make sure to change them to &lt;code&gt;module load PETSc/3.19-iofbf-2023a&lt;/code&gt;</description>
+      <guid>A892</guid>
+      <link>https://docs.nesi.org.nz/Software/Available_Applications/?search=PETSc</link>
+    </item>
+    <item>
+      <title>MED has been added.</title>
+      <category domain="type">softwareAdded</category>
+      <category domain="software">MED</category>
+      <pubDate>Fri, 18 Dec 2026 09:21:01 +1300</pubDate>
+      <description>MED-fichier (Modelisation et Echanges de Donnees) is a library to store and exchange meshed data
+ and computation results, based on HDF5. Includes the Python bindings (med module).
+https://www.salome-platform.org/
+This new module can be loaded with &lt;pre&gt;&lt;code&gt;module load MED/5.0.0-foss-2026&lt;/code&gt;&lt;/pre&gt;</description>
+      <guid>A878</guid>
+      <link>https://docs.nesi.org.nz/Software/Available_Applications/?search=MED</link>
+    </item>
+    <item>
+      <title>SuperLU_DIST has been added.</title>
+      <category domain="type">softwareAdded</category>
+      <category domain="software">SuperLU_DIST</category>
+      <pubDate>Fri, 18 Dec 2026 09:21:01 +1300</pubDate>
+      <description>SuperLU is a general purpose library for the direct solution of large, sparse, nonsymmetric systems
+ of linear equations on high performance machines.
+https://crd-legacy.lbl.gov/~xiaoye/SuperLU/
+This new module can be loaded with &lt;pre&gt;&lt;code&gt;module load SuperLU_DIST/9.4.0-foss-2026&lt;/code&gt;&lt;/pre&gt;</description>
+      <guid>A879</guid>
+      <link>https://docs.nesi.org.nz/Software/Available_Applications/?search=SuperLU_DIST</link>
+    </item>
+    <item>
+      <title>Hypre/3.2.1-foss-2026 added.</title>
+      <category domain="type">versionAdded</category>
+      <category domain="software">Hypre</category>
+      <pubDate>Fri, 18 Dec 2026 09:21:01 +1300</pubDate>
+      <description>Hypre has been updated with a new version, 3.2.1-foss-2026. &lt;pre&gt;&lt;code&gt;module load Hypre/3.2.1-foss-2026&lt;/code&gt;&lt;/pre&gt;</description>
+      <guid>A880</guid>
+      <link>https://docs.nesi.org.nz/Software/Available_Applications/?search=Hypre</link>
+    </item>
+    <item>
+      <title>Default version of Hypre has changed</title>
+      <category domain="type">defaultChanged</category>
+      <category domain="software">Hypre</category>
+      <pubDate>Fri, 18 Dec 2026 09:21:01 +1300</pubDate>
+      <description>The default version of Hypre has changed from 3.2.0-gimkl-2022a to 3.2.1-foss-2026, this is the version that will be loaded when you run &lt;code&gt;module load Hypre&lt;/code&gt;.
+If you wish to continue using 3.2.0-gimkl-2022a in any of your scripts, make sure to change them to &lt;code&gt;module load Hypre/3.2.0-gimkl-2022a&lt;/code&gt;</description>
+      <guid>A881</guid>
+      <link>https://docs.nesi.org.nz/Software/Available_Applications/?search=Hypre</link>
+    </item>
+    <item>
+      <title>MUMPS/5.9.2-foss-2026 added.</title>
+      <category domain="type">versionAdded</category>
+      <category domain="software">MUMPS</category>
+      <pubDate>Fri, 18 Dec 2026 09:21:01 +1300</pubDate>
+      <description>MUMPS has been updated with a new version, 5.9.2-foss-2026. &lt;pre&gt;&lt;code&gt;module load MUMPS/5.9.2-foss-2026&lt;/code&gt;&lt;/pre&gt;</description>
+      <guid>A882</guid>
+      <link>https://docs.nesi.org.nz/Software/Available_Applications/?search=MUMPS</link>
+    </item>
+    <item>
+      <title>Default version of MUMPS has changed</title>
+      <category domain="type">defaultChanged</category>
+      <category domain="software">MUMPS</category>
+      <pubDate>Fri, 18 Dec 2026 09:21:01 +1300</pubDate>
+      <description>The default version of MUMPS has changed from 5.6.1-iofbf-2023a to 5.9.2-foss-2026, this is the version that will be loaded when you run &lt;code&gt;module load MUMPS&lt;/code&gt;.
+If you wish to continue using 5.6.1-iofbf-2023a in any of your scripts, make sure to change them to &lt;code&gt;module load MUMPS/5.6.1-iofbf-2023a&lt;/code&gt;</description>
+      <guid>A883</guid>
+      <link>https://docs.nesi.org.nz/Software/Available_Applications/?search=MUMPS</link>
+    </item>
+    <item>
+      <title>Mmg/5.8.0-gompi-2026 added.</title>
+      <category domain="type">versionAdded</category>
+      <category domain="software">Mmg</category>
+      <pubDate>Fri, 18 Dec 2026 09:21:01 +1300</pubDate>
+      <description>Mmg has been updated with a new version, 5.8.0-gompi-2026. &lt;pre&gt;&lt;code&gt;module load Mmg/5.8.0-gompi-2026&lt;/code&gt;&lt;/pre&gt;</description>
+      <guid>A884</guid>
+      <link>https://docs.nesi.org.nz/Software/Available_Applications/?search=Mmg</link>
+    </item>
+    <item>
+      <title>Default version of Mmg has changed</title>
+      <category domain="type">defaultChanged</category>
+      <category domain="software">Mmg</category>
+      <pubDate>Fri, 18 Dec 2026 09:21:01 +1300</pubDate>
+      <description>The default version of Mmg has changed from 5.8.0-gimpi-2022a to 5.8.0-gompi-2026, this is the version that will be loaded when you run &lt;code&gt;module load Mmg&lt;/code&gt;.
+If you wish to continue using 5.8.0-gimpi-2022a in any of your scripts, make sure to change them to &lt;code&gt;module load Mmg/5.8.0-gimpi-2022a&lt;/code&gt;</description>
+      <guid>A885</guid>
+      <link>https://docs.nesi.org.nz/Software/Available_Applications/?search=Mmg</link>
+    </item>
+    <item>
+      <title>ParMETIS/4.0.3-gompi-2026 added.</title>
+      <category domain="type">versionAdded</category>
+      <category domain="software">ParMETIS</category>
+      <pubDate>Fri, 18 Dec 2026 09:21:01 +1300</pubDate>
+      <description>ParMETIS has been updated with a new version, 4.0.3-gompi-2026. &lt;pre&gt;&lt;code&gt;module load ParMETIS/4.0.3-gompi-2026&lt;/code&gt;&lt;/pre&gt;</description>
+      <guid>A886</guid>
+      <link>https://docs.nesi.org.nz/Software/Available_Applications/?search=ParMETIS</link>
+    </item>
+    <item>
+      <title>Default version of ParMETIS has changed</title>
+      <category domain="type">defaultChanged</category>
+      <category domain="software">ParMETIS</category>
+      <pubDate>Fri, 18 Dec 2026 09:21:01 +1300</pubDate>
+      <description>The default version of ParMETIS has changed from 4.0.3-gimpi-2022a to 4.0.3-gompi-2026, this is the version that will be loaded when you run &lt;code&gt;module load ParMETIS&lt;/code&gt;.
+If you wish to continue using 4.0.3-gimpi-2022a in any of your scripts, make sure to change them to &lt;code&gt;module load ParMETIS/4.0.3-gimpi-2022a&lt;/code&gt;</description>
+      <guid>A887</guid>
+      <link>https://docs.nesi.org.nz/Software/Available_Applications/?search=ParMETIS</link>
+    </item>
+    <item>
+      <title>SCOTCH/7.0.18-gompi-2026 added.</title>
+      <category domain="type">versionAdded</category>
+      <category domain="software">SCOTCH</category>
+      <pubDate>Fri, 18 Dec 2026 09:21:01 +1300</pubDate>
+      <description>SCOTCH has been updated with a new version, 7.0.18-gompi-2026. &lt;pre&gt;&lt;code&gt;module load SCOTCH/7.0.18-gompi-2026&lt;/code&gt;&lt;/pre&gt;</description>
+      <guid>A888</guid>
+      <link>https://docs.nesi.org.nz/Software/Available_Applications/?search=SCOTCH</link>
+    </item>
+    <item>
+      <title>Default version of SCOTCH has changed</title>
+      <category domain="type">defaultChanged</category>
+      <category domain="software">SCOTCH</category>
+      <pubDate>Fri, 18 Dec 2026 09:21:01 +1300</pubDate>
+      <description>The default version of SCOTCH has changed from 7.0.11-gimpi-2022a to 7.0.18-gompi-2026, this is the version that will be loaded when you run &lt;code&gt;module load SCOTCH&lt;/code&gt;.
+If you wish to continue using 7.0.11-gimpi-2022a in any of your scripts, make sure to change them to &lt;code&gt;module load SCOTCH/7.0.11-gimpi-2022a&lt;/code&gt;</description>
+      <guid>A889</guid>
+      <link>https://docs.nesi.org.nz/Software/Available_Applications/?search=SCOTCH</link>
+    </item>
     <item>
       <title>ImageMagick/7.1.2-38-GCCcore-15.2.0 added.</title>
       <category domain="type">versionAdded</category>
