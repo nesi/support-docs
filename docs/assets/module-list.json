@@ -9627,7 +9627,8 @@
             "1.8.5-GCC-11.3.0-VTune",
             "1.9.1-GCC-11.3.0-VTune",
             "1.9.4-GCC-11.3.0-VTune",
-            "1.11.3-GCC-12.3.0-VTune"
+            "1.11.3-GCC-12.3.0-VTune",
+            "1.13.5-GCC-15.2.0-VTune"
         ],
         "admin_list": [
             {
@@ -9635,11 +9636,11 @@
             }
         ],
         "network_licences": [],
-        "default": "1.11.3-GCC-12.3.0-VTune",
+        "default": "1.13.5-GCC-15.2.0-VTune",
         "default_type": "latest",
-        "last_updated": 1740132630,
+        "last_updated": 1797617081,
         "modulefile_text": "",
-        "module_path": "/opt/nesi/CS400_centos7_bdw/modules/all/Julia/1.11.3-GCC-12.3.0-VTune.lua",
+        "module_path": "/opt/nesi/zen3/modules/all/Julia/1.13.5-GCC-15.2.0-VTune.lua",
         "force_hide": false,
         "force_show": false
     },
