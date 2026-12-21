@@ -1,5 +1,5 @@
 (() => {
-  const API_BASE = "https://nesi-docs-rag.nesi-cloudflare.workers.dev";
+  const API_BASE = "https://my-portal.nesi.org.nz";
   const TOKEN_KEY = "chatApiKey";
   const FAB_SEEN_KEY = "chatFabSeen";
   const HISTORY_KEY = "chatHistory";
