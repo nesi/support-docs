@@ -7,8 +7,33 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 09:21:01 +1300</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 09:20:54 +1300</lastBuildDate>
     <atom:link href="http://docs.nesi.org.nz/software_updates.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>geNomad has been added.</title>
+      <category domain="type">softwareAdded</category>
+      <category domain="software">geNomad</category>
+      <pubDate>Thu, 31 Dec 2026 09:20:54 +1300</pubDate>
+      <description>geNomad identifies plasmids and viruses in nucleotide sequences from isolates, metagenomes
+and metatranscriptomes. It combines an alignment-free neural network with a gene-based classifier
+(MMseqs2 marker searches), finds integrated proviruses, assigns virus taxonomy and annotates genes.
+The geNomad database is not part of this module. Download it once with
+  genomad download-database &lt;directory&gt;
+and pass that directory to geNomad's commands.
+https://portal.nersc.gov/genomad/
+This new module can be loaded with &lt;pre&gt;&lt;code&gt;module load geNomad/1.13.0-foss-2026-Python-3.14.4&lt;/code&gt;&lt;/pre&gt;</description>
+      <guid>A902</guid>
+      <link>https://docs.nesi.org.nz/Software/Available_Applications/?search=geNomad</link>
+    </item>
+    <item>
+      <title>TensorFlow/2.22.0-foss-2026-Python-3.14.4-CUDA-13.2.1 added.</title>
+      <category domain="type">versionAdded</category>
+      <category domain="software">TensorFlow</category>
+      <pubDate>Thu, 31 Dec 2026 09:20:54 +1300</pubDate>
+      <description>TensorFlow has been updated with a new version, 2.22.0-foss-2026-Python-3.14.4-CUDA-13.2.1. &lt;pre&gt;&lt;code&gt;module load TensorFlow/2.22.0-foss-2026-Python-3.14.4-CUDA-13.2.1&lt;/code&gt;&lt;/pre&gt;</description>
+      <guid>A903</guid>
+      <link>https://docs.nesi.org.nz/Software/Available_Applications/TensorFlow/</link>
+    </item>
     <item>
       <title>Bazel has been added.</title>
       <category domain="type">softwareAdded</category>
